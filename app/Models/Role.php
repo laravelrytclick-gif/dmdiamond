@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Spatie\Permission\Models\Role as SpatieRole;
+
+class Role extends SpatieRole
+{
+    protected $fillable = [
+        'name',
+        'description',
+    ];
+
+    // DO NOT override permissions()
+    // DO NOT override givePermissionTo()
+    // DO NOT override revokePermissionTo()
+    // DO NOT override hasPermissionTo()
+} 
